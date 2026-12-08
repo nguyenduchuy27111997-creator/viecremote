@@ -24,10 +24,10 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|cloudflare": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 74,
-"last_ok": "2026-12-05",
+"jobs": 78,
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-19"
 },
 "greenhouse|instacart": {
@@ -161,11 +161,11 @@
 "last_ok": "2026-11-30"
 },
 "ashby|supabase": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 82,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"jobs": 80,
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "ashby|resend": {
 "last_polled": "2026-12-06",
@@ -514,11 +514,11 @@
 "last_ok": "2026-12-06"
 },
 "ashby|aptura": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 28,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "ashby|coreflow": {
 "last_polled": "2026-12-03",
@@ -543,11 +543,11 @@
 "last_ok": "2026-12-06"
 },
 "ashby|colonist": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 4,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "ashby|cradlebio": {
 "last_polled": "2026-12-06",
@@ -656,11 +656,11 @@
 "jobs": 0
 },
 "lever|distru": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 6,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "lever|eleostech": {
 "last_polled": "2026-11-06",
@@ -751,10 +751,10 @@
 "last_ok": "2026-12-06"
 },
 "ashby|eightsleep": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 4,
-"last_ok": "2026-12-07",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-10-05"
 },
 "ashby|forus": {
@@ -763,10 +763,10 @@
 "jobs": 0
 },
 "ashby|livekit": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 25,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-19"
 },
 "ashby|felix": {
@@ -846,11 +846,11 @@
 "last_ok": "2026-12-06"
 },
 "lever|metabase": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 21,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "ashby|cantina": {
 "last_polled": "2026-12-06",
@@ -950,10 +950,10 @@
 "last_ok": "2026-12-06"
 },
 "ashby|ether.fi": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 1,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-19"
 },
 "ashby|extend": {
@@ -1260,10 +1260,10 @@
 "jobs": 0
 },
 "ashby|luxor": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 2,
-"last_ok": "2026-12-07",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-10-27"
 },
 "lever|meili": {
@@ -1334,11 +1334,11 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|canonical": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 257,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"jobs": 258,
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|coreweave": {
 "last_polled": "2026-12-06",
@@ -1389,11 +1389,11 @@
 "jobs": 0
 },
 "greenhouse|alpaca": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 72,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"jobs": 71,
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|cloverhealth": {
 "last_polled": "2026-12-06",
@@ -1457,10 +1457,10 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|customerio": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 18,
-"last_ok": "2026-12-07",
+"jobs": 16,
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-11-17"
 },
 "greenhouse|blacksky": {
@@ -1511,10 +1511,10 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|brave": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 11,
-"last_ok": "2026-12-07",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-10-14"
 },
 "greenhouse|canopyworks": {
@@ -1612,10 +1612,10 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|aurosglobal": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 2,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-19"
 },
 "greenhouse|blueroseresearch": {
@@ -1643,11 +1643,11 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|enveritas": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 4,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|fay": {
 "last_polled": "2026-12-06",
@@ -1752,11 +1752,11 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|okx": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 36,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"jobs": 37,
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|verkada": {
 "last_polled": "2026-12-06",
@@ -1796,10 +1796,10 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|sezzle": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 42,
-"last_ok": "2026-12-07",
+"jobs": 46,
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-11-26"
 },
 "greenhouse|thenewyorktimes": {
@@ -1821,11 +1821,11 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|justworks": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 12,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|ionq": {
 "last_polled": "2026-12-06",
@@ -1962,10 +1962,10 @@
 "jobs": 0
 },
 "greenhouse|humansignal": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 2,
-"last_ok": "2026-12-07",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-10-30"
 },
 "greenhouse|launchdarkly": {
@@ -1987,10 +1987,10 @@
 "last_ok": "2026-12-06"
 },
 "ashby|permitflow": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 5,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-19"
 },
 "ashby|prompt": {
@@ -2006,10 +2006,10 @@
 "last_ok": "2026-12-06"
 },
 "ashby|runway-ml": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 49,
-"last_ok": "2026-12-07",
+"jobs": 48,
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-10-15"
 },
 "greenhouse|gofundme": {
@@ -2202,11 +2202,11 @@
 "jobs": 0
 },
 "ashby|revenuecat": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 10,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"jobs": 9,
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "ashby|virtahealth": {
 "last_polled": "2026-12-06",
@@ -2350,11 +2350,11 @@
 "jobs": 0
 },
 "ashby|tempo-xyz": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 4,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|perpay": {
 "last_polled": "2026-12-03",
@@ -2402,10 +2402,10 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|planetscale": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 4,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-19"
 },
 "greenhouse|range": {
@@ -2507,11 +2507,11 @@
 "last_ok": "2026-12-06"
 },
 "ashby|railway": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 4,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "ashby|vitalize": {
 "last_polled": "2026-12-06",
@@ -2627,10 +2627,10 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|lithic": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 9,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-19"
 },
 "greenhouse|ngrokinc": {
@@ -2909,10 +2909,10 @@
 "jobs": 0
 },
 "greenhouse|tmc": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 1,
-"last_ok": "2026-12-05"
+"last_ok": "2026-12-08"
 },
 "greenhouse|waltzhealth": {
 "last_polled": "2026-12-03",
@@ -3017,11 +3017,11 @@
 "last_ok": "2026-12-06"
 },
 "ashby|oyster": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 10,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"jobs": 14,
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "ashby|primer.io": {
 "last_polled": "2026-12-06",
@@ -3048,10 +3048,10 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|consensys": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 9,
-"last_ok": "2026-12-07",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-12-03"
 },
 "greenhouse|generalassembly": {
@@ -3073,11 +3073,11 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|sourcegraph91": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 9,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"jobs": 10,
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|vercel": {
 "last_polled": "2026-12-06",
@@ -3104,10 +3104,10 @@
 "last_ok": "2026-12-06"
 },
 "ashby|0g": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 1,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-19"
 },
 "greenhouse|10alabs": {
@@ -3357,10 +3357,10 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|abacusinsights": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 1,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-19"
 },
 "greenhouse|abbyy": {
@@ -3464,10 +3464,10 @@
 "jobs": 0
 },
 "greenhouse|accelschools": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 5,
-"last_ok": "2026-12-05"
+"last_ok": "2026-12-08"
 },
 "greenhouse|accenturefederalservices": {
 "last_polled": "2026-12-06",
@@ -3734,10 +3734,10 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|admios": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 1,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-19"
 },
 "ashby|adonis": {
@@ -3798,10 +3798,10 @@
 "last_ok": "2026-09-10"
 },
 "greenhouse|aestudio": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 8,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-19"
 },
 "greenhouse|aevexaerospace": {
@@ -3840,10 +3840,10 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|ag1": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 8,
-"last_ok": "2026-12-07",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-10-20"
 },
 "ashby|agavegames": {
@@ -3864,11 +3864,11 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|agency": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 209,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|agencywithin": {
 "last_polled": "2026-12-06",
@@ -3922,11 +3922,11 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|agoda": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 26,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"jobs": 25,
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "ashby|agreena": {
 "last_polled": "2026-10-07",
@@ -3958,10 +3958,10 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|aift": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 4,
-"last_ok": "2026-12-07",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-10-05"
 },
 "greenhouse|air": {
@@ -4098,11 +4098,11 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|akuity": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 9,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"jobs": 10,
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|alabamatitleloansinc": {
 "last_polled": "2026-12-03",
@@ -4116,10 +4116,10 @@
 "last_ok": "2026-11-06"
 },
 "ashby|alan": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 53,
-"last_ok": "2026-12-05",
+"jobs": 54,
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-19"
 },
 "greenhouse|alarmcom": {
@@ -4287,10 +4287,10 @@
 "last_ok": "2026-12-06"
 },
 "ashby|almedia": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 1,
-"last_ok": "2026-12-07",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-11-06"
 },
 "greenhouse|aloyoga": {
@@ -4600,11 +4600,11 @@
 "jobs": 0
 },
 "ashby|anagram": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 1,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|analyst1": {
 "last_polled": "2026-12-07",
@@ -4652,10 +4652,10 @@
 "last_ok": "2026-12-07"
 },
 "ashby|andromeda": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 13,
-"last_ok": "2026-12-07",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-11-19"
 },
 "ashby|anglehealth": {
@@ -4761,11 +4761,11 @@
 "last_ok": "2026-12-06"
 },
 "ashby|anyone-ai": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 223,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "ashby|anyscale": {
 "last_polled": "2026-12-07",
@@ -5813,11 +5813,11 @@
 "last_ok": "2026-10-26"
 },
 "ashby|ava-labs": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 5,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|avalynpharma": {
 "last_polled": "2026-12-07",
@@ -5848,10 +5848,10 @@
 "last_ok": "2026-12-07"
 },
 "greenhouse|avepoint": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 8,
-"last_ok": "2026-12-07",
+"jobs": 7,
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-10-17"
 },
 "greenhouse|avetta": {
@@ -5971,10 +5971,10 @@
 "jobs": 0
 },
 "greenhouse|axon": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 93,
-"last_ok": "2026-12-07",
+"jobs": 91,
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-10-08"
 },
 "greenhouse|axonag": {
@@ -6042,11 +6042,11 @@
 "jobs": 0
 },
 "greenhouse|b12": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 4,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "ashby|b2spin": {
 "last_polled": "2026-12-06",
@@ -6210,11 +6210,11 @@
 "jobs": 0
 },
 "greenhouse|baublebar": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 7,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|bauerhockeycascademaveriklacrosse": {
 "last_polled": "2026-11-29",
@@ -6648,11 +6648,11 @@
 "jobs": 0
 },
 "ashby|bjakcareer": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 155,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|blab": {
 "last_polled": "2026-09-26",
@@ -7744,10 +7744,10 @@
 "last_ok": "2026-12-06"
 },
 "ashby|camunda": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 51,
-"last_ok": "2026-12-05",
+"jobs": 52,
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-19"
 },
 "ashby|canals": {
@@ -8029,10 +8029,10 @@
 "jobs": 0
 },
 "greenhouse|carvana": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 11,
-"last_ok": "2026-12-05",
+"jobs": 9,
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-19"
 },
 "ashby|carwow": {
@@ -8082,10 +8082,10 @@
 "jobs": 0
 },
 "greenhouse|castaigroupinc": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 4,
-"last_ok": "2026-12-05"
+"jobs": 5,
+"last_ok": "2026-12-08"
 },
 "ashby|castle": {
 "last_polled": "2026-12-03",
@@ -8292,11 +8292,11 @@
 "last_ok": "2026-12-06"
 },
 "ashby|centreforeffectivealtruism": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 4,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|centriaautism": {
 "last_polled": "2026-12-06",
@@ -8448,8 +8448,8 @@
 "last_ok": "2026-12-06"
 },
 "ashby|checkatrade": {
-"last_polled": "2026-12-05",
-"fails": 1,
+"last_polled": "2026-12-08",
+"fails": 2,
 "jobs": 1,
 "last_ok": "2026-12-02"
 },
@@ -8637,10 +8637,10 @@
 "last_ok": "2026-11-03"
 },
 "greenhouse|clarishealth62": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 1,
-"last_ok": "2026-12-05"
+"last_ok": "2026-12-08"
 },
 "greenhouse|clariticloudinc": {
 "last_polled": "2026-12-06",
@@ -8727,11 +8727,11 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|clearstreet": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 9,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"jobs": 8,
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|clearviewhealthcarepartners": {
 "last_polled": "2026-12-06",
@@ -8799,10 +8799,10 @@
 "jobs": 0
 },
 "greenhouse|cloudbeds": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 35,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-19"
 },
 "greenhouse|cloudbedsthirdpartyboard": {
@@ -8818,10 +8818,10 @@
 "last_ok": "2026-08-19"
 },
 "greenhouse|cloudsek": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 3,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-19"
 },
 "ashby|cloudzero": {
@@ -8951,10 +8951,10 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|code3": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 8,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-19"
 },
 "greenhouse|codepath": {
@@ -8993,10 +8993,10 @@
 "last_ok": "2026-12-06"
 },
 "ashby|coefficientgiving": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 2,
-"last_ok": "2026-12-07",
+"jobs": 1,
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-12-07"
 },
 "greenhouse|cofraholding": {
@@ -9785,10 +9785,10 @@
 "jobs": 0
 },
 "greenhouse|crisprecruit": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 5,
-"last_ok": "2026-12-05",
+"jobs": 6,
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-19"
 },
 "ashby|critical-energy": {
@@ -10124,10 +10124,10 @@
 "jobs": 0
 },
 "greenhouse|datasocietyresearchinstitute": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 1,
-"last_ok": "2026-12-05"
+"last_ok": "2026-12-08"
 },
 "greenhouse|datasystemsanalystsinc": {
 "last_polled": "2026-12-06",
@@ -10568,10 +10568,10 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|diligentrobotics": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 4,
-"last_ok": "2026-12-05",
+"jobs": 3,
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-19"
 },
 "ashby|directive": {
@@ -10730,10 +10730,10 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|doitintl": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 18,
-"last_ok": "2026-12-07",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-11-26"
 },
 "ashby|doji": {
@@ -10753,10 +10753,10 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|donorbox": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 4,
-"last_ok": "2026-12-05"
+"jobs": 6,
+"last_ok": "2026-12-08"
 },
 "greenhouse|donorschoose": {
 "last_polled": "2026-12-06",
@@ -10839,11 +10839,11 @@
 "last_ok": "2026-12-06"
 },
 "ashby|dourolabs.xyz": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 3,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|downtownmusic": {
 "last_polled": "2026-12-03",
@@ -10857,17 +10857,17 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|dragos": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 65,
-"last_ok": "2026-12-05",
+"jobs": 62,
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-19"
 },
 "ashby|drata": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 1,
-"last_ok": "2026-12-07",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-11-30"
 },
 "greenhouse|drdansanimalhospital": {
@@ -11069,11 +11069,11 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|echodynecorp": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 11,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|eclinicalsolutions": {
 "last_polled": "2026-12-06",
@@ -11100,10 +11100,10 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|edelmanfinancialenginesllc": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 10,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-19"
 },
 "greenhouse|edgewoodpartnersinsurancecenter": {
@@ -11248,10 +11248,10 @@
 "jobs": 0
 },
 "greenhouse|elementbiosciences": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 2,
-"last_ok": "2026-12-07",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-11-16"
 },
 "greenhouse|elend": {
@@ -11278,10 +11278,10 @@
 "jobs": 0
 },
 "greenhouse|eleventhhourgames": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 1,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-19"
 },
 "ashby|elicit": {
@@ -11324,11 +11324,11 @@
 "jobs": 0
 },
 "ashby|ellipsislabs": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 1,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "ashby|elliptic": {
 "last_polled": "2026-12-06",
@@ -11428,10 +11428,10 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|emslinqinc": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 1,
-"last_ok": "2026-12-05"
+"last_ok": "2026-12-08"
 },
 "greenhouse|enavatecareers": {
 "last_polled": "2026-12-06",
@@ -11595,10 +11595,10 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|ensco": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 1,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-22"
 },
 "ashby|ent-security": {
@@ -11770,10 +11770,10 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|eqvilentjobs": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 24,
-"last_ok": "2026-12-05",
+"jobs": 23,
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-19"
 },
 "greenhouse|erasca": {
@@ -11846,10 +11846,10 @@
 "jobs": 0
 },
 "greenhouse|etelligentgroup": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 10,
-"last_ok": "2026-12-05"
+"last_ok": "2026-12-08"
 },
 "ashby|ethereum-foundation": {
 "last_polled": "2026-12-03",
@@ -11928,11 +11928,11 @@
 "last_ok": "2026-09-07"
 },
 "ashby|everai": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 57,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "ashby|everfield": {
 "last_polled": "2026-12-06",
@@ -12040,11 +12040,11 @@
 "worldwide_last": "2026-08-22"
 },
 "greenhouse|exoduspoint": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 2,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "ashby|expa": {
 "last_polled": "2026-12-06",
@@ -12150,11 +12150,11 @@
 "jobs": 0
 },
 "ashby|factory": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 2,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "ashby|faculty": {
 "last_polled": "2026-12-06",
@@ -12192,11 +12192,11 @@
 "last_ok": "2026-12-06"
 },
 "ashby|fal-ai": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 12,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "ashby|falconer": {
 "last_polled": "2026-12-03",
@@ -12251,11 +12251,11 @@
 "last_ok": "2026-12-06"
 },
 "ashby|far.ai": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 13,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|faradayfuture": {
 "last_polled": "2026-12-03",
@@ -12480,10 +12480,10 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|financialtimes33": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 41,
-"last_ok": "2026-12-07",
+"jobs": 40,
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-10-13"
 },
 "ashby|finary": {
@@ -12599,11 +12599,11 @@
 "jobs": 0
 },
 "greenhouse|firstprinciples": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 6,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|firststepsforkids": {
 "last_polled": "2026-12-03",
@@ -12628,10 +12628,10 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|fivetran": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 29,
-"last_ok": "2026-12-05",
+"jobs": 28,
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-19"
 },
 "greenhouse|fixify": {
@@ -12750,10 +12750,10 @@
 "last_ok": "2026-12-06"
 },
 "ashby|flipper": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 3,
-"last_ok": "2026-12-07",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-09-10"
 },
 "ashby|flipturn": {
@@ -12826,10 +12826,10 @@
 "jobs": 0
 },
 "ashby|flutterflow": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 2,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-22"
 },
 "greenhouse|fluxon": {
@@ -12850,10 +12850,10 @@
 "jobs": 0
 },
 "greenhouse|flyzipline": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 296,
-"last_ok": "2026-12-07",
+"jobs": 291,
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-11-11"
 },
 "ashby|fnatic": {
@@ -14181,8 +14181,8 @@
 "last_ok": "2026-10-19"
 },
 "ashby|gradient": {
-"last_polled": "2026-12-07",
-"fails": 2,
+"last_polled": "2026-12-08",
+"fails": 3,
 "jobs": 5,
 "last_ok": "2026-12-05",
 "worldwide_last": "2026-12-05"
@@ -14286,10 +14286,10 @@
 "jobs": 0
 },
 "ashby|gratia": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 3,
-"last_ok": "2026-12-07",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-10-19"
 },
 "ashby|gravie": {
@@ -14640,11 +14640,11 @@
 "last_ok": "2026-08-31"
 },
 "greenhouse|hackerrank": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 5,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "ashby|hadrian-automation": {
 "last_polled": "2026-10-10",
@@ -15429,10 +15429,10 @@
 "last_ok": "2026-12-07"
 },
 "greenhouse|horizenlabstalentpool": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 1,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-22"
 },
 "ashby|horizon3ai": {
@@ -15776,11 +15776,11 @@
 "jobs": 0
 },
 "greenhouse|iftother": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 4,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"jobs": 3,
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "ashby|ignite-reading": {
 "last_polled": "2026-12-03",
@@ -15871,11 +15871,11 @@
 "last_ok": "2026-12-07"
 },
 "ashby|improbable": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 4,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "ashby|impulse": {
 "last_polled": "2026-10-04",
@@ -16040,10 +16040,10 @@
 "last_ok": "2026-09-02"
 },
 "greenhouse|infuse": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 26,
-"last_ok": "2026-12-07",
+"jobs": 23,
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-12-07"
 },
 "greenhouse|ingenious": {
@@ -16117,11 +16117,11 @@
 "last_ok": "2026-12-07"
 },
 "ashby|inspectiv": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 2,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|inspiraeducation": {
 "last_polled": "2026-12-07",
@@ -16465,11 +16465,11 @@
 "last_ok": "2026-12-07"
 },
 "greenhouse|its": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 11,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"jobs": 10,
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|itslogisticsllc": {
 "last_polled": "2026-12-03",
@@ -16758,10 +16758,10 @@
 "last_ok": "2026-12-07"
 },
 "greenhouse|jumio": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 7,
-"last_ok": "2026-12-07",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-10-07"
 },
 "ashby|jump": {
@@ -16964,10 +16964,10 @@
 "last_ok": "2026-10-25"
 },
 "greenhouse|kayzen": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 9,
-"last_ok": "2026-12-07",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-10-28"
 },
 "greenhouse|keeleyconstruction": {
@@ -17220,11 +17220,11 @@
 "last_ok": "2026-11-25"
 },
 "greenhouse|knightdivisiontactical": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 1,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|knit": {
 "last_polled": "2026-12-07",
@@ -17727,10 +17727,10 @@
 "last_ok": "2026-12-07"
 },
 "greenhouse|learnlux": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 4,
-"last_ok": "2026-12-07",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-09-09"
 },
 "greenhouse|learnupon": {
@@ -17837,11 +17837,11 @@
 "last_ok": "2026-10-28"
 },
 "greenhouse|leolabsinc": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 12,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"jobs": 14,
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "ashby|leona": {
 "last_polled": "2026-12-03",
@@ -17849,11 +17849,11 @@
 "jobs": 0
 },
 "greenhouse|levanta": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 8,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"jobs": 7,
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|levelaccess": {
 "last_polled": "2026-12-07",
@@ -18042,11 +18042,11 @@
 "last_ok": "2026-12-07"
 },
 "ashby|lilt-production": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 456,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "ashby|limbic": {
 "last_polled": "2026-12-07",
@@ -18273,11 +18273,11 @@
 "last_ok": "2026-11-16"
 },
 "greenhouse|logos": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 3,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"jobs": 2,
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "ashby|logos-space": {
 "last_polled": "2026-12-07",
@@ -18456,10 +18456,10 @@
 "last_ok": "2026-12-07"
 },
 "greenhouse|lumimeds": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 27,
-"last_ok": "2026-12-07",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-09-14"
 },
 "ashby|luminai": {
@@ -18469,11 +18469,11 @@
 "last_ok": "2026-12-07"
 },
 "greenhouse|luminishealth": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 3,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "ashby|luminovo": {
 "last_polled": "2026-12-07",
@@ -18945,10 +18945,10 @@
 "last_ok": "2026-12-06"
 },
 "ashby|matter-labs": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 4,
-"last_ok": "2026-12-07",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-11-02"
 },
 "ashby|maven-agi": {
@@ -19085,10 +19085,10 @@
 "last_ok": "2026-12-07"
 },
 "ashby|mecka.ai": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 2,
-"last_ok": "2026-12-07",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-12-01"
 },
 "greenhouse|medelitellc": {
@@ -19258,11 +19258,11 @@
 "jobs": 0
 },
 "greenhouse|mercyforanimals": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 6,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "ashby|mergemoney": {
 "last_polled": "2026-12-03",
@@ -19431,11 +19431,11 @@
 "last_ok": "2026-12-07"
 },
 "ashby|mimica": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 16,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|mindgrub": {
 "last_polled": "2026-10-20",
@@ -19477,10 +19477,10 @@
 "last_ok": "2026-12-07"
 },
 "greenhouse|minio": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 35,
-"last_ok": "2026-12-07",
+"jobs": 33,
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-09-29"
 },
 "greenhouse|minitab": {
@@ -20777,10 +20777,10 @@
 "last_ok": "2026-12-06"
 },
 "ashby|omniscient": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 6,
-"last_ok": "2026-12-07",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-10-29"
 },
 "greenhouse|onapsis": {
@@ -20993,11 +20993,11 @@
 "last_ok": "2026-12-07"
 },
 "ashby|openrouter": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 23,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "ashby|opensea": {
 "last_polled": "2026-10-23",
@@ -21060,10 +21060,10 @@
 "last_ok": "2026-12-07"
 },
 "greenhouse|opswat": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 21,
-"last_ok": "2026-12-07",
+"jobs": 22,
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-10-20"
 },
 "greenhouse|optimadermatologycareers": {
@@ -21146,10 +21146,10 @@
 "jobs": 0
 },
 "ashby|orca": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 1,
-"last_ok": "2026-12-07",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-10-23"
 },
 "greenhouse|orcasecurity": {
@@ -21171,11 +21171,11 @@
 "last_ok": "2026-12-07"
 },
 "greenhouse|orderly": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 9,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|orennia": {
 "last_polled": "2026-12-07",
@@ -21236,10 +21236,10 @@
 "jobs": 0
 },
 "greenhouse|osmosis": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 5,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-22"
 },
 "greenhouse|ossiumhealth": {
@@ -21918,11 +21918,11 @@
 "last_ok": "2026-12-07"
 },
 "ashby|pebl": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 32,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "ashby|peec": {
 "last_polled": "2026-11-04",
@@ -21990,11 +21990,11 @@
 "last_ok": "2026-09-29"
 },
 "ashby|percona": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 12,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|perfectserve": {
 "last_polled": "2026-12-07",
@@ -22164,10 +22164,10 @@
 "last_ok": "2026-12-07"
 },
 "greenhouse|pingidentity": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 46,
-"last_ok": "2026-12-07",
+"jobs": 48,
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-10-19"
 },
 "ashby|pingo": {
@@ -22279,11 +22279,11 @@
 "last_ok": "2026-08-24"
 },
 "greenhouse|platacard": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 5,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"jobs": 6,
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "ashby|platformed": {
 "last_polled": "2026-12-03",
@@ -22297,10 +22297,10 @@
 "last_ok": "2026-12-07"
 },
 "greenhouse|platformsh": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 8,
-"last_ok": "2026-12-07",
+"jobs": 7,
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-12-07"
 },
 "greenhouse|platinumdermphysicians": {
@@ -22338,10 +22338,10 @@
 "last_ok": "2026-10-29"
 },
 "ashby|playson": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 5,
-"last_ok": "2026-12-07",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-11-02"
 },
 "greenhouse|playworks96": {
@@ -22686,10 +22686,10 @@
 "worldwide_last": "2026-08-24"
 },
 "greenhouse|prathaminternational": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 2,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-22"
 },
 "ashby|pravah": {
@@ -22699,11 +22699,11 @@
 "last_ok": "2026-08-27"
 },
 "greenhouse|praxent": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 10,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|praxis": {
 "last_polled": "2026-12-03",
@@ -23261,10 +23261,10 @@
 "last_ok": "2026-12-07"
 },
 "greenhouse|quanata": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 1,
-"last_ok": "2026-12-07",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-11-23"
 },
 "greenhouse|quansight": {
@@ -23308,11 +23308,11 @@
 "last_ok": "2026-12-07"
 },
 "greenhouse|quberesearchandtechnologies": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 15,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"jobs": 17,
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|queracomputinginc": {
 "last_polled": "2026-12-06",
@@ -23339,10 +23339,10 @@
 "last_ok": "2026-12-07"
 },
 "greenhouse|quince": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 10,
-"last_ok": "2026-12-07",
+"jobs": 6,
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-10-29"
 },
 "greenhouse|quintoandar": {
@@ -23773,11 +23773,11 @@
 "jobs": 0
 },
 "ashby|reflectionai": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 13,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|reflective": {
 "last_polled": "2026-12-06",
@@ -23941,10 +23941,10 @@
 "jobs": 0
 },
 "ashby|remilia": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 1,
-"last_ok": "2026-12-05"
+"last_ok": "2026-12-08"
 },
 "greenhouse|remixtherapeutics": {
 "last_polled": "2026-09-13",
@@ -24592,10 +24592,10 @@
 "last_ok": "2026-09-13"
 },
 "greenhouse|ruggable": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 1,
-"last_ok": "2026-12-05"
+"last_ok": "2026-12-08"
 },
 "greenhouse|ruggedrobotics": {
 "last_polled": "2026-12-03",
@@ -24627,11 +24627,11 @@
 "last_ok": "2026-12-06"
 },
 "ashby|runpod": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 18,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "ashby|runsybil-jobs": {
 "last_polled": "2026-09-25",
@@ -24694,11 +24694,11 @@
 "jobs": 0
 },
 "ashby|rwazi": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 25,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"jobs": 22,
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|rxsense": {
 "last_polled": "2026-12-06",
@@ -24713,10 +24713,10 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|rzr": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 1,
-"last_ok": "2026-12-07",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-12-01"
 },
 "ashby|sabi": {
@@ -24772,10 +24772,10 @@
 "last_ok": "2026-12-06"
 },
 "ashby|sailorhealth": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 67,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-25"
 },
 "ashby|sailpeak": {
@@ -24943,10 +24943,10 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|sayari": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 9,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-22"
 },
 "ashby|sazabi": {
@@ -24973,11 +24973,11 @@
 "last_ok": "2026-12-06"
 },
 "ashby|scalemath": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 2,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "ashby|scan-com": {
 "last_polled": "2026-12-06",
@@ -25272,18 +25272,18 @@
 "jobs": 0
 },
 "greenhouse|semafor": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 3,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-19"
 },
 "ashby|semgrep": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 5,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "ashby|semperis": {
 "last_polled": "2026-09-10",
@@ -25335,10 +25335,10 @@
 "last_ok": "2026-12-06"
 },
 "ashby|sentient": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 2,
-"last_ok": "2026-12-05"
+"last_ok": "2026-12-08"
 },
 "ashby|sentient-foundation": {
 "last_polled": "2026-12-03",
@@ -25743,17 +25743,17 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|signifyd95": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 6,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-22"
 },
 "ashby|sigp": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 1,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-22"
 },
 "greenhouse|silananotechnologies": {
@@ -25916,10 +25916,10 @@
 "last_ok": "2026-11-03"
 },
 "greenhouse|sixfold": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 1,
-"last_ok": "2026-12-05"
+"last_ok": "2026-12-08"
 },
 "greenhouse|sixgeninc": {
 "last_polled": "2026-12-06",
@@ -25945,11 +25945,11 @@
 "last_ok": "2026-09-16"
 },
 "ashby|skelar": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 41,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"jobs": 40,
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|skildai-careers": {
 "last_polled": "2026-12-06",
@@ -26420,11 +26420,11 @@
 "jobs": 0
 },
 "greenhouse|soraunion": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 9,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|sorcero": {
 "last_polled": "2026-09-13",
@@ -26570,10 +26570,10 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|spauldingridge": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 1,
-"last_ok": "2026-12-05",
+"jobs": 2,
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-19"
 },
 "greenhouse|spcareers": {
@@ -26605,10 +26605,10 @@
 "jobs": 0
 },
 "ashby|specright": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 2,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-22"
 },
 "ashby|specter": {
@@ -26629,10 +26629,10 @@
 "jobs": 0
 },
 "greenhouse|speechify": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 735,
-"last_ok": "2026-12-07",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-10-02"
 },
 "ashby|spekit": {
@@ -26716,10 +26716,10 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|spotme": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 8,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-19"
 },
 "ashby|spoton": {
@@ -26785,10 +26785,10 @@
 "jobs": 0
 },
 "greenhouse|spsnorthamerica": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 6,
-"last_ok": "2026-12-05"
+"last_ok": "2026-12-08"
 },
 "greenhouse|spycloud": {
 "last_polled": "2026-12-06",
@@ -26814,10 +26814,10 @@
 "last_ok": "2026-08-19"
 },
 "ashby|squads": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 1,
-"last_ok": "2026-12-07",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-11-25"
 },
 "greenhouse|squarespace": {
@@ -27046,10 +27046,10 @@
 "last_ok": "2026-12-06"
 },
 "ashby|stellar": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 3,
-"last_ok": "2026-12-07",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-11-03"
 },
 "ashby|stellar-health": {
@@ -27582,10 +27582,10 @@
 "last_ok": "2026-11-30"
 },
 "ashby|sweedpos.com": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 4,
-"last_ok": "2026-12-07",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-11-02"
 },
 "ashby|sweep": {
@@ -27633,11 +27633,11 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|synacksrt": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 1,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|synaptrixlabs": {
 "last_polled": "2026-09-16",
@@ -27745,16 +27745,16 @@
 "jobs": 0
 },
 "ashby|taktile": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 1,
-"last_ok": "2026-12-05"
+"last_ok": "2026-12-08"
 },
 "ashby|talentsafari": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 2,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-22"
 },
 "greenhouse|talkdesk2": {
@@ -27956,10 +27956,10 @@
 "last_ok": "2026-09-10"
 },
 "greenhouse|teachinglab": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 1,
-"last_ok": "2026-12-05"
+"last_ok": "2026-12-08"
 },
 "greenhouse|teads1": {
 "last_polled": "2026-12-06",
@@ -28085,10 +28085,10 @@
 "jobs": 0
 },
 "greenhouse|telnyx54": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 24,
-"last_ok": "2026-12-07",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-10-05"
 },
 "ashby|telus-digital": {
@@ -28175,11 +28175,11 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|tenstorrent": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 31,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"jobs": 34,
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|tenstorrentuniversity": {
 "last_polled": "2026-09-13",
@@ -28257,10 +28257,10 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|testlio": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 17,
-"last_ok": "2026-12-07",
+"jobs": 15,
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-10-09"
 },
 "greenhouse|testnisc": {
@@ -28414,10 +28414,10 @@
 "jobs": 0
 },
 "greenhouse|thefarmersdog": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 1,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-19"
 },
 "greenhouse|thefloridapanthers": {
@@ -28567,10 +28567,10 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|thinkacademymy": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 4,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-19"
 },
 "greenhouse|thinkacademyus": {
@@ -28725,10 +28725,10 @@
 "jobs": 0
 },
 "ashby|tilthq": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 18,
-"last_ok": "2026-12-07",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-10-08"
 },
 "ashby|timely": {
@@ -28851,11 +28851,11 @@
 "last_ok": "2026-09-16"
 },
 "ashby|toogeza": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 18,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|toogoodtogo": {
 "last_polled": "2026-09-22",
@@ -28926,10 +28926,10 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|tpgcareers": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 1,
-"last_ok": "2026-12-05"
+"last_ok": "2026-12-08"
 },
 "greenhouse|tpreducationllc": {
 "last_polled": "2026-12-06",
@@ -28962,11 +28962,11 @@
 "last_ok": "2026-12-06"
 },
 "ashby|tradeify": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 5,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"jobs": 3,
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|traderepublicbank": {
 "last_polled": "2026-09-16",
@@ -29095,10 +29095,10 @@
 "jobs": 0
 },
 "greenhouse|trinityparktalent": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 4,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-19"
 },
 "greenhouse|tripactions": {
@@ -29273,11 +29273,11 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|tubescience52": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 8,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|tubitv": {
 "last_polled": "2026-12-06",
@@ -29303,11 +29303,11 @@
 "last_ok": "2026-12-06"
 },
 "ashby|turbopuffer": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 3,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|turbotenant": {
 "last_polled": "2026-12-03",
@@ -29315,11 +29315,11 @@
 "jobs": 0
 },
 "greenhouse|turing": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 6,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"jobs": 5,
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "ashby|turion-space": {
 "last_polled": "2026-09-22",
@@ -29375,11 +29375,11 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|twistbioscience": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 15,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"jobs": 13,
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|twitch": {
 "last_polled": "2026-09-25",
@@ -29523,10 +29523,10 @@
 "jobs": 0
 },
 "greenhouse|unanet": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 8,
-"last_ok": "2026-12-05",
+"jobs": 7,
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-19"
 },
 "greenhouse|unconventionalinc": {
@@ -29998,11 +29998,11 @@
 "last_ok": "2026-11-18"
 },
 "greenhouse|vaynermedia": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 10,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "ashby|vclusterlabs": {
 "last_polled": "2026-12-06",
@@ -30097,11 +30097,11 @@
 "last_ok": "2026-10-25"
 },
 "greenhouse|veocorporatecareers": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 4,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|veracode": {
 "last_polled": "2026-12-06",
@@ -30798,10 +30798,10 @@
 "last_ok": "2026-12-06"
 },
 "ashby|weaviate": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 2,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-19"
 },
 "ashby|webai": {
@@ -30941,18 +30941,18 @@
 "last_ok": "2026-12-06"
 },
 "ashby|whetstoneresearch": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 2,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "ashby|whippy": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 21,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|whisperaero": {
 "last_polled": "2026-12-06",
@@ -31052,11 +31052,11 @@
 "jobs": 0
 },
 "ashby|windranger": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 3,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|wingspan": {
 "last_polled": "2026-12-03",
@@ -31123,10 +31123,10 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|withmeinc": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 1,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-22"
 },
 "ashby|withpace": {
@@ -31180,11 +31180,11 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|woo": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 2,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "greenhouse|woolpert": {
 "last_polled": "2026-12-06",
@@ -31250,10 +31250,10 @@
 "last_ok": "2026-12-06"
 },
 "greenhouse|workshop": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 1,
-"last_ok": "2026-12-05"
+"last_ok": "2026-12-08"
 },
 "greenhouse|workstream": {
 "last_polled": "2026-12-06",
@@ -31280,18 +31280,18 @@
 "last_ok": "2026-12-06"
 },
 "ashby|worldly": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 2,
-"last_ok": "2026-12-07",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-10-22"
 },
 "greenhouse|worldquant": {
-"last_polled": "2026-12-07",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 53,
-"last_ok": "2026-12-07",
-"worldwide_last": "2026-12-07"
+"jobs": 54,
+"last_ok": "2026-12-08",
+"worldwide_last": "2026-12-08"
 },
 "ashby|wormholelabs": {
 "last_polled": "2026-12-06",
@@ -31375,10 +31375,10 @@
 "jobs": 0
 },
 "greenhouse|xapo61": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 3,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-22"
 },
 "ashby|xbowcareers": {
@@ -31492,10 +31492,10 @@
 "jobs": 0
 },
 "ashby|xyz-reality": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 2,
-"last_ok": "2026-12-05"
+"last_ok": "2026-12-08"
 },
 "greenhouse|yalochatinc": {
 "last_polled": "2026-12-03",
@@ -31633,10 +31633,10 @@
 "last_ok": "2026-09-07"
 },
 "ashby|zeely": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
 "jobs": 16,
-"last_ok": "2026-12-05",
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-19"
 },
 "ashby|zefir": {
@@ -31795,10 +31795,10 @@
 "last_ok": "2026-09-03"
 },
 "greenhouse|zoominfo": {
-"last_polled": "2026-12-05",
+"last_polled": "2026-12-08",
 "fails": 0,
-"jobs": 24,
-"last_ok": "2026-12-05",
+"jobs": 21,
+"last_ok": "2026-12-08",
 "worldwide_last": "2026-08-19"
 },
 "ashby|zoomlogi": {
@@ -32241,16 +32241,16 @@
 "ashby|moxfive": {
 "fails": 0,
 "jobs": 14,
-"worldwide_last": "2026-12-07",
-"last_polled": "2026-12-07",
-"last_ok": "2026-12-07"
+"worldwide_last": "2026-12-08",
+"last_polled": "2026-12-08",
+"last_ok": "2026-12-08"
 },
 "ashby|moxie": {
 "fails": 0,
 "jobs": 6,
-"worldwide_last": "2026-12-07",
-"last_polled": "2026-12-07",
-"last_ok": "2026-12-07"
+"worldwide_last": "2026-12-08",
+"last_polled": "2026-12-08",
+"last_ok": "2026-12-08"
 },
 "greenhouse|mqreferrals": {
 "fails": 4,
@@ -32401,10 +32401,10 @@
 },
 "greenhouse|myriad360": {
 "fails": 0,
-"jobs": 43,
-"worldwide_last": "2026-12-07",
-"last_polled": "2026-12-07",
-"last_ok": "2026-12-07"
+"jobs": 45,
+"worldwide_last": "2026-12-08",
+"last_polled": "2026-12-08",
+"last_ok": "2026-12-08"
 },
 "ashby|mystenlabs": {
 "fails": 0,
